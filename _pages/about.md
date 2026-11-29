@@ -161,7 +161,11 @@ redirect_from:
 <div class="pub-section-title"><span class="lang-en">AI Agent</span><span class="lang-zh">AI 智能体</span></div>
 
 <div class="pub-list">
-
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2410.02644">Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents</a><br>
+    <span class="pub-me">Hanrong Zhang</span>, Jingyuan Huang, Kai Mei, Yifei Yao, Zhenting Wang, Chenlu Zhan, Hongwei Wang, Yongfeng Zhang<br>
+    <div class="pub-link-row"><span class="pub-venue">ICLR 2025</span><a class="pub-link pub-link--icon" href="https://luckfort.github.io/ASBench/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/agiresearch/ASB" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:hqOjcs7Dif8C'></span>{% include pubmeta.html key="asb" %}</div>
+  </div></div>
 
   <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2604.01687">CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification</a><br>
@@ -176,15 +180,11 @@ redirect_from:
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2410.02644">Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents</a><br>
-    <span class="pub-me">Hanrong Zhang</span>, Jingyuan Huang, Kai Mei, Yifei Yao, Zhenting Wang, Chenlu Zhan, Hongwei Wang, Yongfeng Zhang<br>
-    <div class="pub-link-row"><span class="pub-venue">ICLR 2025</span><a class="pub-link pub-link--icon" href="https://luckfort.github.io/ASBench/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/agiresearch/ASB" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:hqOjcs7Dif8C'></span>{% include pubmeta.html key="asb" %}</div>
-  </div></div>
-  <div class="pub-item"><div class="pub-content">
     <a href="https://www.researchgate.net/publication/406488336_Scaling_LLM_Agent_Learning_with_Data_Synthesis_A_Comprehensive_Survey">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Yankai Chen*†, Shicheng Fan, Dehai Min, Shaowen Chen, Huanhuan Ma, ..., Hongwei Wang, Dawn Song, Philip S. Yu, Xue Liu<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span><span class='show_paper_citations' data='qG5_O40AAAAJ:HoB7MX3m0LUC'></span>{% include pubmeta.html key="datasynthsurvey" %}</div>
   </div></div>
+
   <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2604.12285">GAM: Hierarchical Graph-based Agentic Memory for LLM Agents</a><br>
     Zhaofen Wu*, <span class="pub-me">Hanrong Zhang</span>*†, Fulin Lin, Wujiang Xu, Xinran Xu, Yankai Chen, Henry Peng Zou, Shaowen Chen, Weizhi Zhang, Xue Liu, Philip S. Yu, Hongwei Wang†<br>
@@ -192,15 +192,15 @@ redirect_from:
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2606.06741">OpenSkill: Open-World Self-Evolution for LLM Agents</a><br>
-    Zhiling Yan, Dingjie Song, <span class="pub-me">Hanrong Zhang</span>, Wei Liang, Yuxuan Zhang, Yutong Dai, Lifang He, Philip S. Yu, Ran Xu, Xiang Li, Lichao Sun<br>
-    <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><a class="pub-link pub-link--icon" href="https://github.com/OpenLAIR/OpenSkill" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:pqnbT2bcN3wC'></span>{% include pubmeta.html key="openskill" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://openreview.net/forum?id=M30F2071sz">Dr. Claw: An AI Scientist Workspace for Vibe Research</a><br>
     Dingjie Song, <span class="pub-me">Hanrong Zhang</span>, Dawei Liu, Yixin Liu, Zongxia Li, Zhengqing Yuan, Siqi Zhang, Henry Peng Zou, Zhiling Yan, Yuxuan Zhang, Yanfang Ye, Philip S. Yu, Lichao Sun<br>
     <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><a class="pub-link pub-link--icon" href="https://github.com/OpenLAIR/dr-claw" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:EUQCXRtRnyEC'></span>{% include pubmeta.html key="drclaw" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2606.06741">OpenSkill: Open-World Self-Evolution for LLM Agents</a><br>
+    Zhiling Yan, Dingjie Song, <span class="pub-me">Hanrong Zhang</span>, Wei Liang, Yuxuan Zhang, Yutong Dai, Lifang He, Philip S. Yu, Ran Xu, Xiang Li, Lichao Sun<br>
+    <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><a class="pub-link pub-link--icon" href="https://github.com/OpenLAIR/OpenSkill" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:pqnbT2bcN3wC'></span>{% include pubmeta.html key="openskill" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -214,40 +214,22 @@ redirect_from:
 
 <div class="pub-list">
   <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/pdf/2501.09525">Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation</a><br>
+    <span class="pub-me">Hanrong Zhang</span>, Yifei Yao, Zixuan Wang, Jiayuan Su, Mengxuan Li, Peng Peng, Hongwei Wang<br>
+    <div class="pub-link-row"><span class="pub-venue"><span class="wide-only">IEEE Transactions on Industrial Informatics</span><span class="narrow-only">IEEE TII</span></span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class='show_paper_citations' data='qG5_O40AAAAJ:4DMP91E08xMC'></span>{% include pubmeta.html key="cifd" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2405.14672">Invisible Backdoor Attack against Self-supervised Learning</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Zhenting Wang*, Boheng Li, Fulin Lin, Tingxu Han, Mingyu Jin, Chenlu Zhan, Mengnan Du, Hongwei Wang†, Shiqing Ma<br>
     <div class="pub-link-row"><span class="pub-venue">CVPR 2025</span><a class="pub-link pub-link--icon" href="https://github.com/Zhang-Henry/INACTIVE" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class='show_paper_citations' data='qG5_O40AAAAJ:GnPB-g6toBAC'></span>{% include pubmeta.html key="inactive" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/pdf/2501.09525">Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation</a><br>
-    <span class="pub-me">Hanrong Zhang</span>, Yifei Yao, Zixuan Wang, Jiayuan Su, Mengxuan Li, Peng Peng, Hongwei Wang<br>
-    <div class="pub-link-row"><span class="pub-venue"><span class="wide-only">IEEE Transactions on Industrial Informatics</span><span class="narrow-only">IEEE TII</span></span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class='show_paper_citations' data='qG5_O40AAAAJ:4DMP91E08xMC'></span>{% include pubmeta.html key="cifd" %}</div>
-  </div></div>
-
-  <!-- <div class="pub-item"><div class="pub-content">
-    <a href="https://ieeexplore.ieee.org/abstract/document/10114639">Imbalanced Chemical Process Fault Diagnosis Using Balancing GAN With Active Sample Selection</a><br>
-    Peng Peng*, <span class="pub-me">Hanrong Zhang</span>*, Xinyue Wang, Wanqiu Huang, Hongwei Wang<br>
-    <div class="pub-link-row"><span class="pub-venue">IEEE Sensors Journal</span><span class="pub-tag if">IF=4.3</span><span class="pub-tag sci">SCI Q1</span><span class='show_paper_citations' data='qG5_O40AAAAJ:ULOm3_A8WrAC'></span></div>
-  </div></div> -->
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://link.springer.com/article/10.1007/s11761-023-00371-x">SAKA: an intelligent platform for semi-automated knowledge graph construction and application</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Xinyue Wang, Jiabao Pan, Hongwei Wang<br>
     <div class="pub-link-row"><span class="pub-venue"><span class="wide-only">Service Oriented Computing and Applications</span><span class="narrow-only">SOCA</span></span><span class='show_paper_citations' data='qG5_O40AAAAJ:d1gkVwhDpl0C'></span>{% include pubmeta.html key="saka" %}</div>
   </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/pdf/2605.30089v1">Distributionally Robust Set Representation Learning Under Inference-Time Element Corruption</a><br>
-    Yankai Chen, <span class="pub-me">Hanrong Zhang</span>, Bowei He, Philip S. Yu, Xue Liu<br>
-    <div class="pub-link-row"><span class="pub-venue">ICML 2026</span><span class='show_paper_citations' data='qG5_O40AAAAJ:2P1L_qKh6hAC'></span>{% include pubmeta.html key="drsrl" %}</div>
-  </div></div>
-
-  <!-- <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2508.17320">AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations</a><br>
-    Yifei Yao, <span class="pub-me">Hanrong Zhang</span>, Mengnan Du<br>
-    <div class="pub-link-row"><span class="pub-venue">ACL 2026</span><span class='show_paper_citations' data='qG5_O40AAAAJ:3s1wT3WcHBgC'></span></div>
-  </div></div> -->
 
   <div class="pub-item"><div class="pub-content">
     <a href="https://ieeexplore.ieee.org/abstract/document/10510599">Generalized Out-of-distribution Fault Diagnosis (GOOFD) via Internal Contrastive Learning</a><br>
@@ -260,6 +242,24 @@ redirect_from:
     Yifei Yao*, <span class="pub-me">Hanrong Zhang</span>*, Fulin Lin*, Ziyan Jin, Xiaoxiao Li, Hongwei Wang, Ying Chi<br>
     <div class="pub-link-row"><span class="pub-venue"><span class="wide-only">IEEE Journal of Biomedical and Health Informatics</span><span class="narrow-only">IEEE JBHI</span></span><span class="pub-tag if">IF=7.7</span><span class="pub-tag sci">SCI Q1</span><span class='show_paper_citations' data='qG5_O40AAAAJ:4OULZ7Gr8RgC'></span>{% include pubmeta.html key="uncertainty" %}</div>
   </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/pdf/2605.30089v1">Distributionally Robust Set Representation Learning Under Inference-Time Element Corruption</a><br>
+    Yankai Chen, <span class="pub-me">Hanrong Zhang</span>, Bowei He, Philip S. Yu, Xue Liu<br>
+    <div class="pub-link-row"><span class="pub-venue">ICML 2026</span><span class='show_paper_citations' data='qG5_O40AAAAJ:2P1L_qKh6hAC'></span>{% include pubmeta.html key="drsrl" %}</div>
+  </div></div>
+
+  <!-- <div class="pub-item"><div class="pub-content">
+    <a href="https://ieeexplore.ieee.org/abstract/document/10114639">Imbalanced Chemical Process Fault Diagnosis Using Balancing GAN With Active Sample Selection</a><br>
+    Peng Peng*, <span class="pub-me">Hanrong Zhang</span>*, Xinyue Wang, Wanqiu Huang, Hongwei Wang<br>
+    <div class="pub-link-row"><span class="pub-venue">IEEE Sensors Journal</span><span class="pub-tag if">IF=4.3</span><span class="pub-tag sci">SCI Q1</span><span class='show_paper_citations' data='qG5_O40AAAAJ:ULOm3_A8WrAC'></span></div>
+  </div></div> -->
+
+  <!-- <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2508.17320">AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations</a><br>
+    Yifei Yao, <span class="pub-me">Hanrong Zhang</span>, Mengnan Du<br>
+    <div class="pub-link-row"><span class="pub-venue">ACL 2026</span><span class='show_paper_citations' data='qG5_O40AAAAJ:3s1wT3WcHBgC'></span></div>
+  </div></div> -->
 
   <!-- <div class="pub-item"><div class="pub-content">
     <a href="https://ieeexplore.ieee.org/abstract/document/10035077">An Intelligent System for Semantic Information Extraction and Knowledge Graph Construction from Multi-Type Data Sources</a><br>
