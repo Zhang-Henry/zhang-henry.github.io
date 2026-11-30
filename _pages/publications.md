@@ -44,6 +44,12 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a>ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards</a><br>
+    <span class="pub-me">Hanrong Zhang</span>*, Jiayu Zhou*, Chengze Li, Yu Li, Zhaorun Chen, Haiwen Hong, Longtao Huang, Hui Xue, Dehai Min, Langzhou He, Lichao Sun, Philip S. Yu<br>
+    <div class="pub-link-row"><span class="pub-venue">IEEE BigData 2026</span>{% include pubmeta.html key="toolturn" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2611.00544">Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Minghao Liang, Jiawei Wu, Yankai Chen, Shicheng Fan, Zhiwei Liu, Enze Ma, Junwei Yuan, Tianyi Wang, Dehai Min, Kening Zheng, Xue Liu, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="skillpp" %}</div>

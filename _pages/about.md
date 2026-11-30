@@ -192,6 +192,12 @@ redirect_from:
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a>ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards</a><br>
+    <span class="pub-me">Hanrong Zhang</span>*, Jiayu Zhou*, Chengze Li, Yu Li, Zhaorun Chen, Haiwen Hong, Longtao Huang, Hui Xue, Dehai Min, Langzhou He, Lichao Sun, Philip S. Yu<br>
+    <div class="pub-link-row"><span class="pub-venue">IEEE BigData 2026</span>{% include pubmeta.html key="toolturn" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2604.12285">GAM: Hierarchical Graph-based Agentic Memory for LLM Agents</a><br>
     Zhaofen Wu*, <span class="pub-me">Hanrong Zhang</span>*†, Fulin Lin, Wujiang Xu, Xinran Xu, Yankai Chen, Henry Peng Zou, Shaowen Chen, Weizhi Zhang, Xue Liu, Philip S. Yu, Hongwei Wang†<br>
     <div class="pub-link-row"><span class="pub-venue"><span class="wide-only">ACL 2026; ICLR 2026 Workshop</span><span class="narrow-only">ACL 2026</span></span><span class="pub-tag oral">Oral</span><span class='show_paper_citations' data='qG5_O40AAAAJ:fPk4N6BV_jEC'></span>{% include pubmeta.html key="gam" %}</div>
