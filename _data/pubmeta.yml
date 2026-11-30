@@ -214,12 +214,15 @@ drclaw:
 
 datasynthsurvey:
   bibtex: |-
-    @misc{zhang2026scaling,
-      title        = {Scaling {LLM} Agent Learning with Data Synthesis: A Comprehensive Survey},
-      author       = {Hanrong Zhang and Yankai Chen and Shicheng Fan and Dehai Min and Shaowen Chen and Huanhuan Ma and Zhaofen Wu and Jie Yang and Bowei He and Jikun Kang and Kening Zheng and Xi Chen and Chunyu Miao and Fulin Lin and Wei-Chieh Huang and Jiayu Zhou and Haolun Wu and Liancheng Fang and Hong Kang and Langzhou He and Henry Peng Zou and Chengze Li and Jialong Wu and Haiwen Hong and Zhaorun Chen and Hanjun Luo and Linghe Kong and Hongwei Wang and Dawn Song and Philip S. Yu and Xue Liu},
-      year         = {2026},
-      howpublished = {Preprint},
-      url          = {https://www.researchgate.net/publication/406488336_Scaling_LLM_Agent_Learning_with_Data_Synthesis_A_Comprehensive_Survey}
+    @article{202611.2754,
+      doi = {10.20944/preprints202611.2754.v1},
+      url = {https://doi.org/10.20944/preprints202611.2754.v1},
+      year = 2026,
+      month = {November},
+      publisher = {Preprints},
+      author = {Hanrong Zhang and Yankai Chen and Shicheng Fan and Dehai Min and Shaowen Chen and Huanhuan Ma and Zhaofen Wu and Jie Yang and Bowei He and Jikun Kang and Kening Zheng and Xi Chen and Chunyu Miao and Fulin Lin and Wei-Chieh Huang and Jiayu Zhou and Haolun Wu and Liancheng Fang and Hong Kang and Langzhou He and Henry Peng Zou and Chengze Li and Jialong Wu and Haiwen Hong and Zhaorun Chen and Hanjun Luo and Linghe Kong and Hongwei Wang and Philip S. Yu and Xue Liu},
+      title = {Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey},
+      journal = {Preprints}
     }
 
 notallagreement:

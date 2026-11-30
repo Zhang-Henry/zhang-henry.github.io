@@ -32,8 +32,8 @@ author_profile: true
 
 <div class="pub-list">
   <div class="pub-item"><div class="pub-content">
-    <a href="https://www.researchgate.net/publication/406488336_Scaling_LLM_Agent_Learning_with_Data_Synthesis_A_Comprehensive_Survey">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</a><br>
-    <span class="pub-me">Hanrong Zhang</span>*, Yankai Chen*†, Shicheng Fan, Dehai Min, Shaowen Chen, Huanhuan Ma, Zhaofen Wu, Jie Yang, Bowei He, Jikun Kang, Kening Zheng, Xi Chen, Chunyu Miao, Fulin Lin, Wei-Chieh Huang, Jiayu Zhou, Haolun Wu, Liancheng Fang, Hong Kang, Langzhou He, Henry Peng Zou, Chengze Li, Jialong Wu, Haiwen Hong, Zhaorun Chen, Hanjun Luo, Linghe Kong, Hongwei Wang, Dawn Song, Philip S. Yu, Xue Liu<br>
+    <a href="https://www.preprints.org/manuscript/202611.2754">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</a><br>
+    <span class="pub-me">Hanrong Zhang</span>*, Yankai Chen*†, Shicheng Fan, Dehai Min, Shaowen Chen, Huanhuan Ma, Zhaofen Wu, Jie Yang, Bowei He, Jikun Kang, Kening Zheng, Xi Chen, Chunyu Miao, Fulin Lin, Wei-Chieh Huang, Jiayu Zhou, Haolun Wu, Liancheng Fang, Hong Kang, Langzhou He, Henry Peng Zou, Chengze Li, Jialong Wu, Haiwen Hong, Zhaorun Chen, Hanjun Luo, Linghe Kong, Hongwei Wang, Philip S. Yu, Xue Liu<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span><span class="show_paper_citations" data="qG5_O40AAAAJ:HoB7MX3m0LUC"></span>{% include pubmeta.html key="datasynthsurvey" %}</div>
   </div></div>
 
@@ -47,6 +47,12 @@ author_profile: true
     <a href="https://arxiv.org/abs/2611.00544">Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Minghao Liang, Jiawei Wu, Yankai Chen, Shicheng Fan, Zhiwei Liu, Enze Ma, Junwei Yuan, Tianyi Wang, Dehai Min, Kening Zheng, Xue Liu, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="skillpp" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a>Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution</a><br>
+    <span class="pub-me">Hanrong Zhang</span>, Tianyi Wang, Junwei Yuan, Ning Gao, Wudi Wang, Qiushi Sun, William Ren, Ray Chen Zheng, Hao Xu, Shen Guan, Lan Luo, Philip S. Yu, Yuan Li<br>
+    <div class="pub-link-row"><span class="pub-venue">Under Review</span></div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
