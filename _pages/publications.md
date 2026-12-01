@@ -98,6 +98,12 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/pdf?id=eR1Sf3hCq5">Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning</a><br>
+    Hongxing Li, Xiufeng Huang, Dingming Li, Wenjing Jiang, Zixuan Wang, Haolei Xu, <span class="pub-me">Hanrong Zhang</span>, Haiwen Hong, Weiming Lu, Yongliang Shen<br>
+    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="perceive2reason" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2605.20956">A Deployment Audit of Release-Side Risk in Conformal Triage under Prevalence Shift</a><br>
     Chengze Li, Xiao Liu, <span class="pub-me">Hanrong Zhang</span>, Haiyang Peng, Yanghao Ruan, Huanhuan Ma, Chunyu Miao, Qichao Zhou, Xiangrong Qi, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">15th Symposium on Conformal and Probabilistic Prediction with Applications</span><span class="pub-tag oral">Oral</span><span class="show_paper_citations" data="qG5_O40AAAAJ:lSLTfruPkqcC"></span>{% include pubmeta.html key="conformaltriage" %}</div>
