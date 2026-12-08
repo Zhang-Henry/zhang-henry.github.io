@@ -32,12 +32,6 @@ author_profile: true
 
 <div class="pub-list">
   <div class="pub-item"><div class="pub-content">
-    <a href="https://www.preprints.org/manuscript/202611.2754">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</a><br>
-    <span class="pub-me">Hanrong Zhang</span>*, Yankai Chen*†, Shicheng Fan, Dehai Min, Shaowen Chen, Huanhuan Ma, Zhaofen Wu, Jie Yang, Bowei He, Jikun Kang, Kening Zheng, Xi Chen, Chunyu Miao, Fulin Lin, Wei-Chieh Huang, Jiayu Zhou, Haolun Wu, Liancheng Fang, Hong Kang, Langzhou He, Henry Peng Zou, Chengze Li, Jialong Wu, Haiwen Hong, Zhaorun Chen, Hanjun Luo, Linghe Kong, Hongwei Wang, Philip S. Yu, Xue Liu<br>
-    <div class="pub-link-row"><span class="pub-venue">Preprint</span><span class="show_paper_citations" data="qG5_O40AAAAJ:HoB7MX3m0LUC"></span>{% include pubmeta.html key="datasynthsurvey" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2604.01687">CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Shicheng Fan*, Henry Peng Zou, Yankai Chen†, Zhenting Wang, Jiayu Zhou, Chengze Li, Wei-Chieh Huang, Yifei Yao, Kening Zheng, Xue Liu, Xiaoxiao Li, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">COLM 2026</span><a class="pub-link pub-link--icon" href="https://zhang-henry.github.io/CoEvoSkills/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/Zhang-Henry/CoEvoSkills" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:JV2RwH3_ST0C"></span>{% include pubmeta.html key="coevoskills" %}</div>
@@ -47,6 +41,12 @@ author_profile: true
     <a>ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Jiayu Zhou*, Chengze Li, Yu Li, Zhaorun Chen, Haiwen Hong, Longtao Huang, Hui Xue, Dehai Min, Langzhou He, Lichao Sun, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">IEEE BigData 2026</span>{% include pubmeta.html key="toolturn" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://www.preprints.org/manuscript/202611.2754">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</a><br>
+    <span class="pub-me">Hanrong Zhang</span>*, Yankai Chen*†, Shicheng Fan, Dehai Min, Shaowen Chen, Huanhuan Ma, Zhaofen Wu, Jie Yang, Bowei He, Jikun Kang, Kening Zheng, Xi Chen, Chunyu Miao, Fulin Lin, Wei-Chieh Huang, Jiayu Zhou, Haolun Wu, Liancheng Fang, Hong Kang, Langzhou He, Henry Peng Zou, Chengze Li, Jialong Wu, Haiwen Hong, Zhaorun Chen, Hanjun Luo, Linghe Kong, Hongwei Wang, Philip S. Yu, Xue Liu<br>
+    <div class="pub-link-row"><span class="pub-venue">Preprint</span><span class="show_paper_citations" data="qG5_O40AAAAJ:HoB7MX3m0LUC"></span>{% include pubmeta.html key="datasynthsurvey" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -68,21 +68,9 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2609.01662">Not All Agreement Counts as Corroboration: Provenance-Conserving Multi-View Fusion for Typed Action Admission in Human-Robot Collaboration</a><br>
-    Zekai Jin, <span class="pub-me">Hanrong Zhang</span>, Yihong Tang, Fei Hu, Zhen Dong, Yi Shao<br>
-    <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="notallagreement" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2508.17320">AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations</a><br>
     Yifei Yao, <span class="pub-me">Hanrong Zhang</span>, Mengnan Du<br>
     <div class="pub-link-row"><span class="pub-venue">ACL 2026</span><span class="show_paper_citations" data="qG5_O40AAAAJ:3s1wT3WcHBgC"></span>{% include pubmeta.html key="adaptivek" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/pdf/2605.30089v1">Distributionally Robust Set Representation Learning Under Inference-Time Element Corruption</a><br>
-    Yankai Chen, <span class="pub-me">Hanrong Zhang</span>, Bowei He, Philip S. Yu, Xue Liu<br>
-    <div class="pub-link-row"><span class="pub-venue">ICML 2026</span><span class="show_paper_citations" data="qG5_O40AAAAJ:2P1L_qKh6hAC"></span>{% include pubmeta.html key="drsrl" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -92,21 +80,21 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/pdf/2605.30089v1">Distributionally Robust Set Representation Learning Under Inference-Time Element Corruption</a><br>
+    Yankai Chen, <span class="pub-me">Hanrong Zhang</span>, Bowei He, Philip S. Yu, Xue Liu<br>
+    <div class="pub-link-row"><span class="pub-venue">ICML 2026</span><span class="show_paper_citations" data="qG5_O40AAAAJ:2P1L_qKh6hAC"></span>{% include pubmeta.html key="drsrl" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2609.01662">Not All Agreement Counts as Corroboration: Provenance-Conserving Multi-View Fusion for Typed Action Admission in Human-Robot Collaboration</a><br>
+    Zekai Jin, <span class="pub-me">Hanrong Zhang</span>, Yihong Tang, Fei Hu, Zhen Dong, Yi Shao<br>
+    <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="notallagreement" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2606.06741">OpenSkill: Open-World Self-Evolution for LLM Agents</a><br>
     Zhiling Yan, Dingjie Song, <span class="pub-me">Hanrong Zhang</span>, Wei Liang, Yuxuan Zhang, Yutong Dai, Lifang He, Philip S. Yu, Ran Xu, Xiang Li, Lichao Sun<br>
     <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><a class="pub-link pub-link--icon" href="https://github.com/OpenLAIR/OpenSkill" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:pqnbT2bcN3wC"></span>{% include pubmeta.html key="openskill" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://openreview.net/pdf?id=eR1Sf3hCq5">Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning</a><br>
-    Hongxing Li, Xiufeng Huang, Dingming Li, Wenjing Jiang, Zixuan Wang, Haolei Xu, <span class="pub-me">Hanrong Zhang</span>, Haiwen Hong, Weiming Lu, Yongliang Shen<br>
-    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="perceive2reason" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://openreview.net/pdf?id=20Uq8TMRek">Babel-Eval: Evaluating LLM Robustness to Code-Mixing &amp; Expression Barriers for Migrant-Worker Service Access</a><br>
-    Hanjun Luo, Jiaheng Wen, Huaye Zeng, Feiyang Wu, Chengxi Zhang, Junting Mao, Haobo Zhang, Yuhan Lu, Zhimu Huang, Yingbin Jin, <span class="pub-me">Hanrong Zhang</span>, Richeng Xuan, Jialin Li, Jiang Li, Hanan Salam<br>
-    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="babeleval" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -128,9 +116,9 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2609.33295">TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces</a><br>
-    Dehai Min, Daoan Zhang, Yiming Zeng, Huayi Zhang, Ziyi Chen, Yan Zhang, Qinbo Bai, Mengyuan Chao, Jing Ning, Qiyue Hua, Huiyi Chen, <span class="pub-me">Hanrong Zhang</span>, Henry Peng Zou, Jie Yang, Wei Xu, Philip S. Yu<br>
-    <div class="pub-link-row"><span class="pub-venue">Preprint</span><a class="pub-link pub-link--icon" href="https://zhishanq.github.io/TraceDance/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a>{% include pubmeta.html key="tracedance" %}</div>
+    <a href="https://openreview.net/pdf?id=eR1Sf3hCq5">Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning</a><br>
+    Hongxing Li, Xiufeng Huang, Dingming Li, Wenjing Jiang, Zixuan Wang, Haolei Xu, <span class="pub-me">Hanrong Zhang</span>, Haiwen Hong, Weiming Lu, Yongliang Shen<br>
+    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="perceive2reason" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -140,33 +128,9 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2610.19366">Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</a><br>
-    Minghao Guo, Qingyue Jiao, Xiujin Liu, Jianhong Pang, Ruimeng Yang, Naihao Xu, Liwei Che, Haochen Xue, Ziqi Wang, Xinying Cai, Jiaxuan Luo, Jiaxin Deng, Xuesong Ye, Jintao Qu, Wenyao Gao, Jingwen Gu, Chenyang Zhao, Shichun Liu, Guibin Zhang, Zefang Liu, Siyin Wang, Wujiang Xu, Danrui Li, Zeru Shi, Woongyeong Yeo, Shuang Liu, Wei-Chieh Huang, Weizhi Zhang, Tianyu Yang, Kangsan Kim, Yebowen Hu, Bowen Wen, Bowen Jiang, Haohao Su, Ming Yin, Sheldon Yu, Mian Zhang, Yuyan Chen, <span class="pub-me">Hanrong Zhang</span>, Kai Mei, Zihao Zhang, Mingyu Jin, Xi Zhu, Hengyi Wang, Tianxin Wei, Linyong Nan, Zhenwen Liang, Zhendong Chu, Ziqi Huang, Yongye Su, Sixun Dong, Shujian Liu, Kaiqu Liang, Jiaojiao Han, Zhaoye Fei, Kun Wang, Shihan Dou, Zhichun Guo, Xingjian Diao, Zeqi Gu, Heng Wang, Tao Feng, Cheng Qian, Hamid Palangi, Silei Xu, Xi Yun, Yi Zhu, Shilong Liu, Qingsong Wen, Sung Ju Hwang, Zuxuan Wu, Yu-Gang Jiang, Yiyu Shi, Dimitris N. Metaxas, Jiaxuan You, Julian McAuley, Mengdi Wang, Jiawei Han, Philip S. Yu, Ziyi Ye<br>
-    <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="mmagentmemory" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2611.34232">OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms</a><br>
-    Hui Shen*, Yunta Hsieh*, Jianing Ma*, Zhuoran Yin*, Zhuhan Bao*, Ziyuan Liu*, Qi Han*, Xiuqi Xu*, ..., <span class="pub-me">Hanrong Zhang</span>, ..., Qiushi Sun†, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong<br>
-    <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span><a class="pub-link pub-link--icon" href="https://os-copilot.github.io" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/OS-Copilot/OS-Omni" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>{% include pubmeta.html key="osomni" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <strong>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</strong><br>
-    Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, <span class="pub-me">Hanrong Zhang</span>, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Philip S. Yu<br>
-    <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span>{% include pubmeta.html key="jarvisbench" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2608.15008">Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents</a><br>
     Wei-Chieh Huang, Weizhi Zhang, Yuchen Wu, Yankai Chen, Eric Hanchen Jiang, Wooseong Yang, Yiwei Yang, Henry Peng Zou, <span class="pub-me">Hanrong Zhang</span>, Ying Nian Wu, Haolun Wu, Kai-Wei Chang, Philip S. Yu, Xue Liu, Aylin Caliskan<br>
     <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span><a class="pub-link" href="https://www.catalyzex.com/paper/arxiv:2608.15008/code">Request Code</a><span class="show_paper_citations" data="qG5_O40AAAAJ:pyW8ca7W8N0C"></span>{% include pubmeta.html key="harnessmemory" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a href="https://openreview.net/forum?id=GYEZL0GbjT">AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning</a><br>
-    Hanjun Luo, Qiushi Liu, Jingya Zhang, Haihong Pang, Jiaheng Wen, Yifei Ma, Yu Yao, Chengxi Zhang, <span class="pub-me">Hanrong Zhang</span>, Yankai Chen, Hanan Salam<br>
-    <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><span class="show_paper_citations" data="qG5_O40AAAAJ:_xSYboBqXhAC"></span>{% include pubmeta.html key="autocrat" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -176,9 +140,27 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/forum?id=GYEZL0GbjT">AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning</a><br>
+    Hanjun Luo, Qiushi Liu, Jingya Zhang, Haihong Pang, Jiaheng Wen, Yifei Ma, Yu Yao, Chengxi Zhang, <span class="pub-me">Hanrong Zhang</span>, Yankai Chen, Hanan Salam<br>
+    <div class="pub-link-row"><span class="pub-venue">EMNLP 2026</span><span class="show_paper_citations" data="qG5_O40AAAAJ:_xSYboBqXhAC"></span>{% include pubmeta.html key="autocrat" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2505.00753">LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey</a><br>
     Henry Peng Zou, Wei-Chieh Huang, Yaozu Wu, Jizhou Guo, Yankai Chen, Chunyu Miao, Hoang Nguyen, Yue Zhou, Weizhi Zhang, Liancheng Fang, <span class="pub-me">Hanrong Zhang</span>, Fangxin Wang, Pengfei Zhang, Huacan Wang, Langzhou He, Yangning Li, Dongyuan Li, Renhe Jiang, Xue Liu, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">ACL 2026</span><a class="pub-link pub-link--icon" href="https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:maZDTaKrznsC"></span>{% include pubmeta.html key="hacsurvey" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/pdf?id=20Uq8TMRek">Babel-Eval: Evaluating LLM Robustness to Code-Mixing &amp; Expression Barriers for Migrant-Worker Service Access</a><br>
+    Hanjun Luo, Jiaheng Wen, Huaye Zeng, Feiyang Wu, Chengxi Zhang, Junting Mao, Haobo Zhang, Yuhan Lu, Zhimu Huang, Yingbin Jin, <span class="pub-me">Hanrong Zhang</span>, Richeng Xuan, Jialin Li, Jiang Li, Hanan Salam<br>
+    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="babeleval" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2609.33295">TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces</a><br>
+    Dehai Min, Daoan Zhang, Yiming Zeng, Huayi Zhang, Ziyi Chen, Yan Zhang, Qinbo Bai, Mengyuan Chao, Jing Ning, Qiyue Hua, Huiyi Chen, <span class="pub-me">Hanrong Zhang</span>, Henry Peng Zou, Jie Yang, Wei Xu, Philip S. Yu<br>
+    <div class="pub-link-row"><span class="pub-venue">Preprint</span><a class="pub-link pub-link--icon" href="https://zhishanq.github.io/TraceDance/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a>{% include pubmeta.html key="tracedance" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -192,6 +174,24 @@ author_profile: true
     Yifan Hu, Jie Yang, Xilin Dai, Wanxu Cai, Kuiye Ding, Yuante Li, Qinghua Liu, Enze Ma, Zhiyuan Qu, Yixin Wang, Binyan Xu, Kexin Zhang, Peiyuan Liu, Zhijian Xu, Guibin Zhang, Yujin Tang, Yanwei Yue, Kening Zheng, Chengze Li, <span class="pub-me">Hanrong Zhang</span>, Haoyan Xu, Naiqi Li, Tao Dai, Dawei Cheng, John Paparrizos, Kaize Ding, Tian Zhou, Qiang Xu, Shu-tao Xia, Shirui Pan, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">TMLR</span><span class="show_paper_citations" data="qG5_O40AAAAJ:SeFeTyx0c_EC"></span>{% include pubmeta.html key="agenticts" %}</div>
   </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <strong>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</strong><br>
+    Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, <span class="pub-me">Hanrong Zhang</span>, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Philip S. Yu<br>
+    <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span>{% include pubmeta.html key="jarvisbench" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2610.19366">Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</a><br>
+    Minghao Guo, Qingyue Jiao, Xiujin Liu, Jianhong Pang, Ruimeng Yang, Naihao Xu, Liwei Che, Haochen Xue, Ziqi Wang, Xinying Cai, Jiaxuan Luo, Jiaxin Deng, Xuesong Ye, Jintao Qu, Wenyao Gao, Jingwen Gu, Chenyang Zhao, Shichun Liu, Guibin Zhang, Zefang Liu, Siyin Wang, Wujiang Xu, Danrui Li, Zeru Shi, Woongyeong Yeo, Shuang Liu, Wei-Chieh Huang, Weizhi Zhang, Tianyu Yang, Kangsan Kim, Yebowen Hu, Bowen Wen, Bowen Jiang, Haohao Su, Ming Yin, Sheldon Yu, Mian Zhang, Yuyan Chen, <span class="pub-me">Hanrong Zhang</span>, Kai Mei, Zihao Zhang, Mingyu Jin, Xi Zhu, Hengyi Wang, Tianxin Wei, Linyong Nan, Zhenwen Liang, Zhendong Chu, Ziqi Huang, Yongye Su, Sixun Dong, Shujian Liu, Kaiqu Liang, Jiaojiao Han, Zhaoye Fei, Kun Wang, Shihan Dou, Zhichun Guo, Xingjian Diao, Zeqi Gu, Heng Wang, Tao Feng, Cheng Qian, Hamid Palangi, Silei Xu, Xi Yun, Yi Zhu, Shilong Liu, Qingsong Wen, Sung Ju Hwang, Zuxuan Wu, Yu-Gang Jiang, Yiyu Shi, Dimitris N. Metaxas, Jiaxuan You, Julian McAuley, Mengdi Wang, Jiawei Han, Philip S. Yu, Ziyi Ye<br>
+    <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="mmagentmemory" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2611.34232">OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms</a><br>
+    Hui Shen*, Yunta Hsieh*, Jianing Ma*, Zhuoran Yin*, Zhuhan Bao*, Ziyuan Liu*, Qi Han*, Xiuqi Xu*, ..., <span class="pub-me">Hanrong Zhang</span>, ..., Qiushi Sun†, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong<br>
+    <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span><a class="pub-link pub-link--icon" href="https://os-copilot.github.io" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/OS-Copilot/OS-Omni" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>{% include pubmeta.html key="osomni" %}</div>
+  </div></div>
 </div>
 
 <div class="pub-year-title">2025</div>
@@ -204,15 +204,15 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/abs/2405.14672">Invisible Backdoor Attack against Self-supervised Learning</a><br>
-    <span class="pub-me">Hanrong Zhang</span>*, Zhenting Wang*, Boheng Li, Fulin Lin, Tingxu Han, Mingyu Jin, Chenlu Zhan, Mengnan Du, Hongwei Wang†, Shiqing Ma<br>
-    <div class="pub-link-row"><span class="pub-venue">CVPR 2025</span><a class="pub-link pub-link--icon" href="https://github.com/Zhang-Henry/INACTIVE" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:GnPB-g6toBAC"></span>{% include pubmeta.html key="inactive" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/pdf/2501.09525">Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Yifei Yao, Zixuan Wang, Jiayuan Su, Mengxuan Li, Peng Peng, Hongwei Wang<br>
     <div class="pub-link-row"><span class="pub-venue">IEEE Transactions on Industrial Informatics</span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4DMP91E08xMC"></span>{% include pubmeta.html key="cifd" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2405.14672">Invisible Backdoor Attack against Self-supervised Learning</a><br>
+    <span class="pub-me">Hanrong Zhang</span>*, Zhenting Wang*, Boheng Li, Fulin Lin, Tingxu Han, Mingyu Jin, Chenlu Zhan, Mengnan Du, Hongwei Wang†, Shiqing Ma<br>
+    <div class="pub-link-row"><span class="pub-venue">CVPR 2025</span><a class="pub-link pub-link--icon" href="https://github.com/Zhang-Henry/INACTIVE" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:GnPB-g6toBAC"></span>{% include pubmeta.html key="inactive" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -226,15 +226,15 @@ author_profile: true
 
 <div class="pub-list">
   <div class="pub-item"><div class="pub-content">
-    <a href="https://ieeexplore.ieee.org/document/11554906">From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion</a><br>
-    Yifei Yao*, <span class="pub-me">Hanrong Zhang</span>*, Fulin Lin*, Ziyan Jin, Xiaoxiao Li, Hongwei Wang, Ying Chi<br>
-    <div class="pub-link-row"><span class="pub-venue">IEEE Journal of Biomedical and Health Informatics</span><span class="pub-tag if">IF=7.7</span><span class="pub-tag sci">SCI Q1</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4OULZ7Gr8RgC"></span>{% include pubmeta.html key="uncertainty" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://ieeexplore.ieee.org/abstract/document/10510599">Generalized Out-of-distribution Fault Diagnosis (GOOFD) via Internal Contrastive Learning</a><br>
     Xingyue Wang*, <span class="pub-me">Hanrong Zhang</span>*, Xinlong Qiao, Ke Ma, Shuting Tao, Peng Peng, Hongwei Wang<br>
     <div class="pub-link-row"><span class="pub-venue">IEEE Transactions on Industrial Informatics</span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4TOpqqG69KYC"></span>{% include pubmeta.html key="goofd" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://ieeexplore.ieee.org/document/11554906">From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion</a><br>
+    Yifei Yao*, <span class="pub-me">Hanrong Zhang</span>*, Fulin Lin*, Ziyan Jin, Xiaoxiao Li, Hongwei Wang, Ying Chi<br>
+    <div class="pub-link-row"><span class="pub-venue">IEEE Journal of Biomedical and Health Informatics</span><span class="pub-tag if">IF=7.7</span><span class="pub-tag sci">SCI Q1</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4OULZ7Gr8RgC"></span>{% include pubmeta.html key="uncertainty" %}</div>
   </div></div>
 </div>
 

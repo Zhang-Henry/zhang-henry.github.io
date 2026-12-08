@@ -43,7 +43,7 @@ redirect_from:
   </div>
   <div class="news-item">
     <span class="news-date">2026.09</span>
-    <span class="news-content"><span class="lang-en">🎉 Two papers are accepted by NeurIPS 2026.</span><span class="lang-zh">🎉 两篇论文被 NeurIPS 2026 录用。</span></span>
+    <span class="news-content"><span class="lang-en">🎉 Three papers are accepted by NeurIPS 2026.</span><span class="lang-zh">🎉 三篇论文被 NeurIPS 2026 录用。</span></span>
   </div>
   <div class="news-item">
     <span class="news-date">2026.09</span>
