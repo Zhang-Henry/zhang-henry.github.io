@@ -204,15 +204,15 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a href="https://arxiv.org/pdf/2501.09525">Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation</a><br>
-    <span class="pub-me">Hanrong Zhang</span>, Yifei Yao, Zixuan Wang, Jiayuan Su, Mengxuan Li, Peng Peng, Hongwei Wang<br>
-    <div class="pub-link-row"><span class="pub-venue">IEEE Transactions on Industrial Informatics</span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4DMP91E08xMC"></span>{% include pubmeta.html key="cifd" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2405.14672">Invisible Backdoor Attack against Self-supervised Learning</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Zhenting Wang*, Boheng Li, Fulin Lin, Tingxu Han, Mingyu Jin, Chenlu Zhan, Mengnan Du, Hongwei Wang†, Shiqing Ma<br>
     <div class="pub-link-row"><span class="pub-venue">CVPR 2025</span><a class="pub-link pub-link--icon" href="https://github.com/Zhang-Henry/INACTIVE" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><span class="show_paper_citations" data="qG5_O40AAAAJ:GnPB-g6toBAC"></span>{% include pubmeta.html key="inactive" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/pdf/2501.09525">Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation</a><br>
+    <span class="pub-me">Hanrong Zhang</span>, Yifei Yao, Zixuan Wang, Jiayuan Su, Mengxuan Li, Peng Peng, Hongwei Wang<br>
+    <div class="pub-link-row"><span class="pub-venue">IEEE Transactions on Industrial Informatics</span><span class="pub-tag if">IF=12.3</span><span class="pub-tag sci">SCI Q1 Top</span><span class="show_paper_citations" data="qG5_O40AAAAJ:4DMP91E08xMC"></span>{% include pubmeta.html key="cifd" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
