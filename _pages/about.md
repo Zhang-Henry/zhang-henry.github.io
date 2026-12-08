@@ -35,7 +35,7 @@ redirect_from:
 <div class="news-list">
   <div class="news-item">
     <span class="news-date">2026.11</span>
-    <span class="news-content"><span class="lang-en">🎉 One paper is accepted by AAAI 2027.</span><span class="lang-zh">🎉 一篇论文被 AAAI 2027 录用。</span></span>
+    <span class="news-content"><span class="lang-en">🎉 Two papers are accepted by AAAI 2027.</span><span class="lang-zh">🎉 两篇论文被 AAAI 2027 录用。</span></span>
   </div>
   <div class="news-item">
     <span class="news-date">2026.10</span>

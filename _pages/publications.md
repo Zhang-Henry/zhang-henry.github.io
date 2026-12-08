@@ -104,6 +104,12 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/pdf?id=20Uq8TMRek">Babel-Eval: Evaluating LLM Robustness to Code-Mixing &amp; Expression Barriers for Migrant-Worker Service Access</a><br>
+    Hanjun Luo, Jiaheng Wen, Huaye Zeng, Feiyang Wu, Chengxi Zhang, Junting Mao, Haobo Zhang, Yuhan Lu, Zhimu Huang, Yingbin Jin, <span class="pub-me">Hanrong Zhang</span>, Richeng Xuan, Jialin Li, Jiang Li, Hanan Salam<br>
+    <div class="pub-link-row"><span class="pub-venue">AAAI 2027</span>{% include pubmeta.html key="babeleval" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2605.20956">A Deployment Audit of Release-Side Risk in Conformal Triage under Prevalence Shift</a><br>
     Chengze Li, Xiao Liu, <span class="pub-me">Hanrong Zhang</span>, Haiyang Peng, Yanghao Ruan, Huanhuan Ma, Chunyu Miao, Qichao Zhou, Xiangrong Qi, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">15th Symposium on Conformal and Probabilistic Prediction with Applications</span><span class="pub-tag oral">Oral</span><span class="show_paper_citations" data="qG5_O40AAAAJ:lSLTfruPkqcC"></span>{% include pubmeta.html key="conformaltriage" %}</div>
@@ -137,6 +143,12 @@ author_profile: true
     <a href="https://arxiv.org/abs/2610.19366">Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</a><br>
     Minghao Guo, Qingyue Jiao, Xiujin Liu, Jianhong Pang, Ruimeng Yang, Naihao Xu, Liwei Che, Haochen Xue, Ziqi Wang, Xinying Cai, Jiaxuan Luo, Jiaxin Deng, Xuesong Ye, Jintao Qu, Wenyao Gao, Jingwen Gu, Chenyang Zhao, Shichun Liu, Guibin Zhang, Zefang Liu, Siyin Wang, Wujiang Xu, Danrui Li, Zeru Shi, Woongyeong Yeo, Shuang Liu, Wei-Chieh Huang, Weizhi Zhang, Tianyu Yang, Kangsan Kim, Yebowen Hu, Bowen Wen, Bowen Jiang, Haohao Su, Ming Yin, Sheldon Yu, Mian Zhang, Yuyan Chen, <span class="pub-me">Hanrong Zhang</span>, Kai Mei, Zihao Zhang, Mingyu Jin, Xi Zhu, Hengyi Wang, Tianxin Wei, Linyong Nan, Zhenwen Liang, Zhendong Chu, Ziqi Huang, Yongye Su, Sixun Dong, Shujian Liu, Kaiqu Liang, Jiaojiao Han, Zhaoye Fei, Kun Wang, Shihan Dou, Zhichun Guo, Xingjian Diao, Zeqi Gu, Heng Wang, Tao Feng, Cheng Qian, Hamid Palangi, Silei Xu, Xi Yun, Yi Zhu, Shilong Liu, Qingsong Wen, Sung Ju Hwang, Zuxuan Wu, Yu-Gang Jiang, Yiyu Shi, Dimitris N. Metaxas, Jiaxuan You, Julian McAuley, Mengdi Wang, Jiawei Han, Philip S. Yu, Ziyi Ye<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="mmagentmemory" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://arxiv.org/abs/2611.34232">OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms</a><br>
+    Hui Shen*, Yunta Hsieh*, Jianing Ma*, Zhuoran Yin*, Zhuhan Bao*, Ziyuan Liu*, Qi Han*, Xiuqi Xu*, ..., <span class="pub-me">Hanrong Zhang</span>, ..., Qiushi Sun†, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong<br>
+    <div class="pub-link-row"><span class="pub-venue">NeurIPS 2026</span><a class="pub-link pub-link--icon" href="https://os-copilot.github.io" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a><a class="pub-link pub-link--icon" href="https://github.com/OS-Copilot/OS-Omni" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>{% include pubmeta.html key="osomni" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
