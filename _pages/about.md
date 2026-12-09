@@ -562,6 +562,7 @@ redirect_from:
       <span class="service-tag conf">KDD 2026</span>
       <span class="service-tag conf">WWW 2027</span>
       <span class="service-tag conf">AAAI 2027</span>
+      <span class="service-tag conf">IJCAI 2027</span>
       <span class="service-tag conf">MICCAI 2026</span>
     </div>
   </div>
