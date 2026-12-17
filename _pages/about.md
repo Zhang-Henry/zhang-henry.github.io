@@ -34,6 +34,10 @@ redirect_from:
 
 <div class="news-list">
   <div class="news-item">
+    <span class="news-date">2026.12</span>
+    <span class="news-content"><span class="lang-en">🎉 Three papers are accepted by ICLR 2027.</span><span class="lang-zh">🎉 三篇论文被 ICLR 2027 录用。</span></span>
+  </div>
+  <div class="news-item">
     <span class="news-date">2026.11</span>
     <span class="news-content"><span class="lang-en">🎉 Two papers are accepted by AAAI 2027.</span><span class="lang-zh">🎉 两篇论文被 AAAI 2027 录用。</span></span>
   </div>
@@ -178,9 +182,9 @@ redirect_from:
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
-    <a>Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution</a><br>
+    <a href="https://openreview.net/forum?id=e7wLoKZq45">Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Tianyi Wang, Junwei Yuan, Ning Gao, Wudi Wang, Qiushi Sun, William Ren, Ray Chen Zheng, Hao Xu, Shen Guan, Lan Luo, Philip S. Yu, Yuan Li<br>
-    <div class="pub-link-row"><span class="pub-venue">Under Review</span></div>
+    <div class="pub-link-row"><span class="pub-venue">ICLR 2027</span>{% include pubmeta.html key="msb" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">

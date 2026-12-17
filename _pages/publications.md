@@ -38,6 +38,12 @@ author_profile: true
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/forum?id=e7wLoKZq45">Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution</a><br>
+    <span class="pub-me">Hanrong Zhang</span>, Tianyi Wang, Junwei Yuan, Ning Gao, Wudi Wang, Qiushi Sun, William Ren, Ray Chen Zheng, Hao Xu, Shen Guan, Lan Luo, Philip S. Yu, Yuan Li<br>
+    <div class="pub-link-row"><span class="pub-venue">ICLR 2027</span>{% include pubmeta.html key="msb" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
     <a>ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards</a><br>
     <span class="pub-me">Hanrong Zhang</span>*, Jiayu Zhou*, Chengze Li, Yu Li, Zhaorun Chen, Haiwen Hong, Longtao Huang, Hui Xue, Dehai Min, Langzhou He, Lichao Sun, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">IEEE BigData 2026</span>{% include pubmeta.html key="toolturn" %}</div>
@@ -53,12 +59,6 @@ author_profile: true
     <a href="https://arxiv.org/abs/2611.00544">Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement</a><br>
     <span class="pub-me">Hanrong Zhang</span>, Minghao Liang, Jiawei Wu, Yankai Chen, Shicheng Fan, Zhiwei Liu, Enze Ma, Junwei Yuan, Tianyi Wang, Dehai Min, Kening Zheng, Xue Liu, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">Preprint</span>{% include pubmeta.html key="skillpp" %}</div>
-  </div></div>
-
-  <div class="pub-item"><div class="pub-content">
-    <a>Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution</a><br>
-    <span class="pub-me">Hanrong Zhang</span>, Tianyi Wang, Junwei Yuan, Ning Gao, Wudi Wang, Qiushi Sun, William Ren, Ray Chen Zheng, Hao Xu, Shen Guan, Lan Luo, Philip S. Yu, Yuan Li<br>
-    <div class="pub-link-row"><span class="pub-venue">Under Review</span></div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -101,6 +101,12 @@ author_profile: true
     <a href="https://arxiv.org/abs/2605.20956">A Deployment Audit of Release-Side Risk in Conformal Triage under Prevalence Shift</a><br>
     Chengze Li, Xiao Liu, <span class="pub-me">Hanrong Zhang</span>, Haiyang Peng, Yanghao Ruan, Huanhuan Ma, Chunyu Miao, Qichao Zhou, Xiangrong Qi, Philip S. Yu<br>
     <div class="pub-link-row"><span class="pub-venue">15th Symposium on Conformal and Probabilistic Prediction with Applications</span><span class="pub-tag oral">Oral</span><span class="show_paper_citations" data="qG5_O40AAAAJ:lSLTfruPkqcC"></span>{% include pubmeta.html key="conformaltriage" %}</div>
+  </div></div>
+
+  <div class="pub-item"><div class="pub-content">
+    <a href="https://openreview.net/forum?id=jD0sBMOSeK">Beyond Math and Code: Lightweight Corpus-Grounded Process Rewards for Factual Question Answering</a><br>
+    Shicheng Fan, Haochang Hao, Dehai Min, Weihao Liu, <span class="pub-me">Hanrong Zhang</span>, Lingwei Wei, Henry Peng Zou, Chengquan Guo, Jie Yang, Honghui Bao, Zhiwei Liu, Lu Cheng, Philip S. Yu<br>
+    <div class="pub-link-row"><span class="pub-venue">ICLR 2027</span>{% include pubmeta.html key="beyondmath" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
@@ -160,7 +166,7 @@ author_profile: true
   <div class="pub-item"><div class="pub-content">
     <a href="https://arxiv.org/abs/2609.33295">TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces</a><br>
     Dehai Min, Daoan Zhang, Yiming Zeng, Huayi Zhang, Ziyi Chen, Yan Zhang, Qinbo Bai, Mengyuan Chao, Jing Ning, Qiyue Hua, Huiyi Chen, <span class="pub-me">Hanrong Zhang</span>, Henry Peng Zou, Jie Yang, Wei Xu, Philip S. Yu<br>
-    <div class="pub-link-row"><span class="pub-venue">Preprint</span><a class="pub-link pub-link--icon" href="https://zhishanq.github.io/TraceDance/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a>{% include pubmeta.html key="tracedance" %}</div>
+    <div class="pub-link-row"><span class="pub-venue">ICLR 2027</span><a class="pub-link pub-link--icon" href="https://zhishanq.github.io/TraceDance/" title="Project website" aria-label="Project website"><i class="fas fa-globe" aria-hidden="true"></i></a>{% include pubmeta.html key="tracedance" %}</div>
   </div></div>
 
   <div class="pub-item"><div class="pub-content">
