@@ -23,6 +23,7 @@ author_profile: true
     <a class="pub-action scholar_url" href="https://scholar.google.com/citations?user=qG5_O40AAAAJ"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
     <span class="pub-action"><i class="ai ai-google-scholar"></i> <span id="total_cit">...</span> citations</span>
     <span class="pub-action"><i class="ai ai-google-scholar"></i> h-index <span id="h_index">...</span></span>
+    <span class="pub-action"><i class="ai ai-google-scholar"></i> <span id="first_cit">...</span> <span class="lang-en">(co-)first-author citations</span><span class="lang-zh">（共同）一作引用</span></span>
     <a class="pub-action pub-action-primary" href="{{ '/#-publications' | relative_url }}"><span class="lang-en">Selected Publications</span><span class="lang-zh">代表性论文</span></a>
   </div>
 </div>

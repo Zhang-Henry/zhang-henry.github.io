@@ -36,8 +36,10 @@
 % Re-route the existing \textcolor{blue}{...} links to the navy accent
 \colorlet{blue}{navy}
 % Publication metadata: quiet topic labels with selective impact emphasis
-\newcommand{\catg}[1]{{\setlength{\fboxsep}{1.2pt}\setlength{\fboxrule}{0.4pt}\fcolorbox{navy!35}{navy!7}{\scriptsize\upshape\bfseries\vphantom{Agy/()}\textcolor{navy}{#1}}}}
-\newcommand{\metric}[1]{{\setlength{\fboxsep}{1.2pt}\setlength{\fboxrule}{0.4pt}\fcolorbox{award!40}{award!8}{\scriptsize\upshape\bfseries\vphantom{Agy/()}\textcolor{award}{#1}}}}
+\newcommand{\catg}[1]{\raisebox{1pt}{\setlength{\fboxsep}{1.2pt}\setlength{\fboxrule}{0.4pt}\fcolorbox{navy!35}{navy!7}{\scriptsize\upshape\bfseries\vphantom{Agy/()}\textcolor{navy}{#1}}}}
+% Heading tag: \metric raised to sit centred on the larger heading text.
+\newcommand{\headmetric}[1]{\raisebox{0.3pt}{\metric{#1}}}
+\newcommand{\metric}[1]{\raisebox{1pt}{\setlength{\fboxsep}{1.2pt}\setlength{\fboxrule}{0.4pt}\fcolorbox{award!40}{award!8}{\scriptsize\upshape\bfseries\vphantom{Agy/()}\textcolor{award}{#1}}}}
 
 \setlength{\multicolsep}{-3.0pt}
 \setlength{\columnsep}{-1pt}
@@ -271,12 +273,12 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Google \textnormal{$\cdot$ Android \& DeepMind} \metric{Invited Talk at NVIDIA}}{May 2026 -- Present}
+      {Google \textnormal{$\cdot$ Android \& DeepMind} \headmetric{Invited Talk at NVIDIA}}{May 2026 -- Present}
       {Student Researcher, Data Synthesis for Gemini and Long-Horizon GUI Agents}{Mountain View, California, US}
       \resumeItemListStart
         \resumeItem{\textbf{Training:} Synthesize large-scale, diverse \textbf{task queries and GUI trajectories} to strengthen \textbf{Gemini}'s GUI-agent capabilities.}
         \resumeItem{\textbf{Environment Synthesis:} Build \textbf{Android-based mock apps} with resettable backend state and verifiable outcomes for internal Android-agent evaluation.}
-        \resumeItem{\textbf{Evaluation Data Synthesis:} Build \textbf{Mobile Skills Bench (MSB)}, a benchmark for long-horizon interactive mobile agents.
+        \resumeItem{\textbf{Evaluation Data Synthesis:} Build \textbf{Mobile Skills Bench (ICLR'27)}, a benchmark for long-horizon interactive mobile agents.
         \begin{itemize}[topsep=0pt, partopsep=0pt]
           \item\small{Synthesize verifiable, multi-stage cross-app tasks, paired with an interactive user simulator.}
           \item\small{Benchmark frontier models on long-horizon tasks under both pure-GUI and hybrid (GUI + MCP + CLI) execution.}
@@ -312,24 +314,24 @@
 %     %\resumeSubHeadingListEnd
 
 \section{Selected Publications and Preprints}
-\small{\textit{Full publication list is available on \href{https://scholar.google.com/citations?user=qG5_O40AAAAJ&hl=zh-CN}{\textcolor{blue}{Google Scholar}}. * denotes Equal Contribution. $^\dagger$ denotes Corresponding Author.}}
+\noindent{\small\textcolor{muted}{\faQuoteRight}\,Citations \textbf{\textcolor{navy}{1,612}}\enspace\textcolor{muted}{$\cdot$}\enspace h-index \textbf{\textcolor{navy}{17}}\enspace\textcolor{muted}{$\cdot$}\enspace First-Author Citations \textbf{\textcolor{warm}{1,233}}\hfill\textcolor{muted}{\textit{* Equal Contribution.\ \ $^\dagger$ Corresponding Author.}}}\small % keep \small active for the list below, as before
 
 \begin{enumerate}[itemsep=5pt, topsep=5pt, parsep=1pt, leftmargin=*, label={\textcolor{navy}{[\arabic*]}}]
-    \item \small{\textbf{[ICLR 2025]} \textbf{H.~Zhang}, J.~Huang, K.~Mei, Y.~Yao, Z.~Wang, C.~Zhan, H.~Wang, Y.~Zhang, \href{https://arxiv.org/abs/2410.02644}{\textcolor{blue}{\textit{Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents}}}. \href{https://github.com/agiresearch/ASB}{\textcolor{blue}{[Code]}} \href{https://luckfort.github.io/ASBench/}{\textcolor{blue}{[Website]}} \catg{AI Security} \metric{800+ citations $\cdot$ 300+ GitHub stars}
+    \item \small{\textbf{[ICLR 2025]} \textbf{H.~Zhang}, J.~Huang, K.~Mei, Y.~Yao, Z.~Wang, C.~Zhan, H.~Wang, Y.~Zhang, \href{https://arxiv.org/abs/2410.02644}{\textcolor{blue}{\textit{Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents}}}. \href{https://github.com/agiresearch/ASB}{\textcolor{blue}{[Code]}} \href{https://luckfort.github.io/ASBench/}{\textcolor{blue}{[Website]}} \catg{AI Security} \metric{$\sim$900 citations $\cdot$ 300+ GitHub stars}
     % (\textit{Working with Prof. \href{https://www.yongfeng.me/}{Yongfeng Zhang}, Rutgers})
     }
-    \item \small{\textbf{[COLM 2026]} \textbf{H.~Zhang}, S.~Fan, H.~P.~Zou, Y.~Chen$^\dagger$, Z.~Wang, J.~Zhou, C.~Li, W.-C.~Huang, Y.~Yao, K.~Zheng, X.~Liu, X.~Li, P.~S.~Yu, \href{https://arxiv.org/abs/2604.01687}{\textcolor{blue}{\textit{CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification}}}. \href{https://github.com/Zhang-Henry/CoEvoSkills}{\textcolor{blue}{[Code]}} \catg{Recursive Self-Improvement} \metric{$\sim$180 citations $\cdot$ $\sim$100 GitHub stars}}
-    \item \small{\textbf{[Preprint]} \textbf{H.~Zhang}, M.~Liang, J.~Wu, Y.~Chen, S.~Fan, Z.~Liu, E.~Ma, J.~Yuan, T.~Wang, D.~Min, K.~Zheng, X.~Liu, P.~S.~Yu, \href{https://arxiv.org/abs/2611.00544}{\textcolor{blue}{\textit{Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement}}}. \catg{Continual Learning}}
+    \item \small{\textbf{[COLM 2026]} \textbf{H.~Zhang}, S.~Fan, H.~P.~Zou, Y.~Chen$^\dagger$, Z.~Wang, J.~Zhou, C.~Li, W.-C.~Huang, Y.~Yao, K.~Zheng, X.~Liu, X.~Li, P.~S.~Yu, \href{https://arxiv.org/abs/2604.01687}{\textcolor{blue}{\textit{CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification}}}. \href{https://github.com/Zhang-Henry/CoEvoSkills}{\textcolor{blue}{[Code]}} \catg{Recursive Self-Improvement} \metric{$\sim$200 citations $\cdot$ $\sim$100 GitHub stars}}
     \item \small{\textbf{[ICLR 2027]} \textbf{H.~Zhang}, T.~Wang, J.~Yuan, N.~Gao, W.~Wang, Q.~Sun, W.~Ren, R.~C.~Zheng, H.~Xu, S.~Guan, L.~Luo, P.~S.~Yu, Y.~Li, \textit{Mobile Skills Bench: Benchmarking Long-Horizon Interactive Mobile Agents with Multimodal Skills under Hybrid Execution}. \catg{Agent Data Synthesis}}
     \item \small{\textbf{[CVPR 2025]} \textbf{H.~Zhang}, Z.~Wang, B.~Li, F.~Lin, T.~Han, M.~Jin, C.~Zhan, M.~Du, H.~Wang$^\dagger$, S.~Ma, \href{https://arxiv.org/abs/2405.14672}{\textcolor{blue}{\textit{Invisible Backdoor Attack against Self-supervised Learning}}}. \href{https://github.com/Zhang-Henry/INACTIVE}{\textcolor{blue}{[Code]}} \catg{AI Security}
     % (\textit{Working with Prof. \href{https://people.cs.umass.edu/~shiqingma/}{Shiqing Ma}, UMass Amherst; Prof. \href{https://mengnandu.com/}{Mengnan Du}, NJIT})
     }
-    \item \small{\textbf{[IEEE BigData 2026]} \textbf{H.~Zhang}*, J.~Zhou*, C.~Li, Y.~Li, Z.~Chen, H.~Hong, L.~Huang, H.~Xue, D.~Min, L.~He, L.~Sun, P.~S.~Yu, \textit{ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards}. \catg{Agent Data Synthesis}}
     \item \small{\textbf{[ACL 2026]} Z.~Wu*, \textbf{H.~Zhang}*$^\dagger$, F.~Lin, W.~Xu, X.~Xu, Y.~Chen, H.~P.~Zou, S.~Chen, W.~Zhang, X.~Liu, P.~S.~Yu, H.~Wang$^\dagger$, \href{https://arxiv.org/abs/2604.12285}{\textcolor{blue}{\textit{GAM: Hierarchical Graph-based Agentic Memory for LLM Agents}}}. ICLR 2026 Workshop \metric{Oral}. \catg{Agent Memory}}
+    \item \small{\textbf{[Preprint]} \textbf{H.~Zhang}, M.~Liang, J.~Wu, Y.~Chen, S.~Fan, Z.~Liu, E.~Ma, J.~Yuan, T.~Wang, D.~Min, K.~Zheng, X.~Liu, P.~S.~Yu, \href{https://arxiv.org/abs/2611.00544}{\textcolor{blue}{\textit{Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement}}}. \catg{Continual Learning}}
+    \item \small{\textbf{[IEEE BigData 2026]} \textbf{H.~Zhang}*, J.~Zhou*, C.~Li, Y.~Li, Z.~Chen, H.~Hong, L.~Huang, H.~Xue, D.~Min, L.~He, L.~Sun, P.~S.~Yu, \textit{ToolTurn: Graph-Guided Data Synthesis for Multi-Turn Tool Learning with Verifiable Rewards}. \catg{Agent Data Synthesis}}
     \item \small{\textbf{[Preprint]} \textbf{H.~Zhang}, Y.~Chen$^\dagger$, S.~Fan, \dots, P.~S.~Yu, X.~Liu, \href{https://www.preprints.org/manuscript/202611.2754}{\textcolor{blue}{\textit{Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey}}}. \catg{Agent Data Synthesis}}
-    \item \small{\textbf{[EMNLP 2026]} Z.~Yan, D.~Song, \textbf{H.~Zhang}, W.~Liang, Y.~Zhang, Y.~Dai, L.~He, P.~S.~Yu, R.~Xu, X.~Li, L.~Sun, \href{https://arxiv.org/abs/2606.06741}{\textcolor{blue}{\textit{OpenSkill: Open-World Self-Evolution for LLM Agents}}}. \href{https://github.com/OpenLAIR/OpenSkill}{\textcolor{blue}{[Code]}} \catg{Recursive Self-Improvement}}
     \item \small{\textbf{[IEEE Transactions on Industrial Informatics]} \textbf{H.~Zhang}, Y.~Yao, Z.~Wang, J.~Su, M.~Li, P.~Peng, H.~Wang, \href{https://arxiv.org/pdf/2501.09525}{\textcolor{blue}{\textit{Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation}}}. \catg{Continual Learning} \metric{IF 12.3 $\cdot$ SCI Q1 $\cdot$ Top Journal}}
-    \item \small{\textbf{[IEEE Journal of Biomedical and Health Informatics]} Y.~Yao*, \textbf{H.~Zhang}*, F.~Lin*, Z.~Jin, X.~Li, H.~Wang, Y.~Chi, \href{https://ieeexplore.ieee.org/document/11554906}{\textcolor{blue}{\textit{From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion}}}. \catg{Continual Learning} \metric{IF 7.7 $\cdot$ SCI Q1}}
+    \item \small{\textbf{[EMNLP 2026]} Z.~Yan, D.~Song, \textbf{H.~Zhang}, W.~Liang, Y.~Zhang, Y.~Dai, L.~He, P.~S.~Yu, R.~Xu, X.~Li, L.~Sun, \href{https://arxiv.org/abs/2606.06741}{\textcolor{blue}{\textit{OpenSkill: Open-World Self-Evolution for LLM Agents}}}. \href{https://github.com/OpenLAIR/OpenSkill}{\textcolor{blue}{[Code]}} \catg{Recursive Self-Improvement}}
+    \item \small{\textbf{[IEEE Journal of Biomedical and Health Informatics]} Y.~Yao*, \textbf{H.~Zhang}*, F.~Lin*, Z.~Jin, X.~Li, H.~Wang, Y.~Chi, \href{https://ieeexplore.ieee.org/document/11554906}{\textcolor{blue}{\textit{From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion}}}. \catg{Continual Learning} \metric{IF 7.7 $\cdot$ SCI Q1 $\cdot$ Top Journal}}
 %   \item \small{X.~Wang*, \textbf{H.~Zhang}*, X.~Qiao, K.~Ma, S.~Tao, P.~Peng, H.~Wang, \href{https://ieeexplore.ieee.org/abstract/document/10510599}{\textcolor{blue}{\textit{Generalized Out-of-distribution Fault Diagnosis (GOOFD) via Internal Contrastive Learning}}}, \textbf{IEEE Transactions on Industrial Informatics}. \catg{OOD Detection} \metric{IF 12.3 $\cdot$ SCI Q1 $\cdot$ Top Journal}}
 %     \item \small{\textbf{Hanrong Zhang}, Xinyue Wang, Jiabao Pan, Hongwei Wang, \href{https://link.springer.com/article/10.1007/s11761-023-00371-x}{\textcolor{blue}{\textit{SAKA: an intelligent platform for semi-automated knowledge graph construction and application}}}, \textbf{Service Oriented Computing and Applications}. \catg{Knowledge Graph}}
     % \item \small{\textbf{Hanrong Zhang}, Xinyue Wang, Bo Qin, Hongwei Wang, \textit{An Intelligent System for Semantic Information Extraction and Knowledge Graph Construction from Multi-Type Data Sources}, \textbf{IEEE ICEBE 2022}. \href{https://ieeexplore.ieee.org/abstract/document/10035077}{\textcolor{blue}{[Paper]}} \catg{(Knowledge Graph)}}
@@ -339,7 +341,7 @@
     % \item \small{Core contributor, \textit{Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey}, \textbf{Preprint}. \href{https://arxiv.org/abs/2602.06052}{\textcolor{blue}{[Paper]}} \catg{(Agent Memory)}}
 \end{enumerate}
 \vspace{2pt}
-{\small\textit{Other co-authored:} ICLR 2027$\times$2, NeurIPS 2026$\times$3, ICML 2026, ACL 2026$\times$2, EMNLP 2026$\times$3, AAAI 2027$\times$2, TMLR$\times$2, etc.}
+{\small\textit{Other co-authored:} ICLR'27$\times$2, NeurIPS'26$\times$3, ICML'26, ACL'26$\times$2, EMNLP'26$\times$3, AAAI'27$\times$2, TMLR$\times$2, etc.}
 
 % \vspace{-21pt}
 % \section{Selected Honors}
@@ -371,7 +373,7 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
-      {\textbf{Agent Security Bench (ASB)}}{\textcolor{blue}{ICLR 2025, First Author}}
+      {\textbf{Agent Security Bench (ASB)} \headmetric{Invited Talk at NUS}}{\textcolor{blue}{ICLR 2025, First Author}}
       \resumeItemListStart
         % \resumeItem{\textbf{Impact:} Now a \textbf{foundational and widely-adopted benchmark} for LLM-agent security, with \textbf{260+ GitHub stars} and \textbf{280+ citations} (as of Jun. 2026).}
         \resumeItem{\textbf{Motivation:} LLM agents extend LLM reasoning into real-world action: by calling tools, updating memory, and executing multi-step plans, they directly change external environments, making agent security more critical than standard AIGC safety; yet prior evaluations lacked a unified benchmark spanning prompts, tools, memory, and planning.}
@@ -380,7 +382,7 @@
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{Self-Evolving Agent Skills} \metric{Invited Talk at Alibaba}}{\textcolor{blue}{CoEvoSkills (COLM 2026, First Author) \& OpenSkill (EMNLP 2026)}}
+      {\textbf{Self-Evolving Agent Skills} \headmetric{Invited Talk at Alibaba}}{\textcolor{blue}{CoEvoSkills (COLM 2026, First Author) \& OpenSkill (EMNLP 2026)}}
       \resumeItemListStart
         \resumeItem{\textbf{Motivation:} Agent skills can boost performance on professional tasks, but we identify a \textbf{human--machine misalignment}: human-curated skills are costly, and skills humans find helpful are not necessarily useful to agents, sometimes even hurting performance in SkillsBench domains; agents should therefore author their own skills.}
         \resumeItem{\textbf{Contribution:} Propose \textbf{CoEvoSkills}, which co-evolves multi-file skill packages with a surrogate verifier in closed-world settings, and \textbf{OpenSkill}, which self-evolves skills via open-world knowledge retrieval.}

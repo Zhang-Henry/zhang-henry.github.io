@@ -21,6 +21,19 @@
                 }
             }
 
+            // (Co-)first-author citations: sum over the user's (co-)first-author papers.
+            // Add a paper's Scholar id here when a new (co-)first-author paper appears.
+            var firstAuthorIds = ['qG5_O40AAAAJ:JV2RwH3_ST0C', 'qG5_O40AAAAJ:HoB7MX3m0LUC', 'qG5_O40AAAAJ:fPk4N6BV_jEC', 'qG5_O40AAAAJ:hqOjcs7Dif8C', 'qG5_O40AAAAJ:GnPB-g6toBAC', 'qG5_O40AAAAJ:4DMP91E08xMC', 'qG5_O40AAAAJ:4TOpqqG69KYC', 'qG5_O40AAAAJ:4OULZ7Gr8RgC', 'qG5_O40AAAAJ:d1gkVwhDpl0C', 'qG5_O40AAAAJ:ULOm3_A8WrAC', 'qG5_O40AAAAJ:u5HHmVD_uO8C'];
+            var firstCitElement = document.getElementById('first_cit');
+            if (firstCitElement && data['publications']) {
+                var firstSum = 0;
+                firstAuthorIds.forEach(function (id) {
+                    var p = data['publications'][id];
+                    if (p && p['num_citations']) { firstSum += p['num_citations']; }
+                });
+                firstCitElement.innerHTML = firstSum;
+            }
+
             var scholar_url = document.getElementsByClassName('scholar_url');
             Array.prototype.forEach.call(scholar_url, function(element) {
                 element.href = "https://scholar.google.com/citations?user=" + data['scholar_id'];
