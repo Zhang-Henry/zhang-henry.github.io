@@ -7,8 +7,12 @@ on:
     paths:
       - "CV/CV_Hanrong_Zhang.tex"
       - "scripts/build_cv.sh"
+      - "scripts/update_cv_citations.py"
       - ".github/workflows/build-cv.yml"
   workflow_dispatch:
+  # Daily, after the homepage's Scholar data is refreshed (noon Pacific).
+  schedule:
+    - cron: "17 21 * * *"
 
 permissions:
   contents: write
@@ -25,7 +29,27 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # A Scholar problem must not block a normal CV build (the old numbers stay),
+      # but the daily run should show up as failed.
+      - name: Update citation numbers
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+        run: |
+          git fetch --depth=1 origin google-scholar-stats
+          git show FETCH_HEAD:gs_data.json > "$RUNNER_TEMP/gs_data.json"
+          python3 scripts/update_cv_citations.py "$RUNNER_TEMP/gs_data.json"
+
+      # On the daily run, only rebuild when a number changed.
+      - name: Decide whether to build
+        id: decide
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && git diff --quiet -- CV/CV_Hanrong_Zhang.tex; then
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install LaTeX
+        if: steps.decide.outputs.build == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
@@ -37,17 +61,19 @@ jobs:
             texlive-latex-recommended
 
       - name: Build and sync CV PDF
+        if: steps.decide.outputs.build == 'true'
         run: ./scripts/build_cv.sh
 
       - name: Commit updated CV PDF
+        if: steps.decide.outputs.build == 'true'
         run: |
-          if git diff --quiet -- CV/CV_Hanrong_Zhang.pdf assets/pdf/CV_Hanrong_Zhang.pdf; then
+          if git diff --quiet -- CV/CV_Hanrong_Zhang.tex CV/CV_Hanrong_Zhang.pdf assets/pdf/CV_Hanrong_Zhang.pdf; then
             echo "CV PDFs are already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add CV/CV_Hanrong_Zhang.pdf assets/pdf/CV_Hanrong_Zhang.pdf
+          git add CV/CV_Hanrong_Zhang.tex CV/CV_Hanrong_Zhang.pdf assets/pdf/CV_Hanrong_Zhang.pdf
           git commit -m "Build CV PDF"
           git push origin "HEAD:${GITHUB_REF_NAME}"
